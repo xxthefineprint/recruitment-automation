@@ -43,3 +43,6 @@ Global and niche talent acquisition · People operations · Process improvement 
 Jenniffer Balasa — Computer Science graduate and HR operations professional.
 
 [Professional portfolio](https://app.notion.com/p/jennifferbalasa/) | [LinkedIn](https://linkedin.com/in/jenniffer-balasa)
+
+
+[Related portfolio case study — Digital HR & Workflow Optimization](https://app.notion.com/p/42714dd46b678109958ded107df7378f)
